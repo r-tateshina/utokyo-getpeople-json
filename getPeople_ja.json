@@ -12249,14 +12249,6 @@
   }
 ,
   {
-    "tag":"000026602",
-    "name":"谷口　怜",
-    "position":"准教授",
-    "affiliation":"大学院医学系研究科",
-    "url":"/focus/ja/people/k0001_05407.html"
-  }
-,
-  {
     "tag":"000026601",
     "name":"SU JIE",
     "position":"特任助教",
@@ -17195,7 +17187,7 @@
   {
     "tag":"000024257",
     "name":"岡部　貴雄",
-    "position":"特任助教",
+    "position":"特任講師",
     "affiliation":"生産技術研究所",
     "url":"/focus/ja/people/k0001_04257.html"
   }
@@ -18035,7 +18027,7 @@
   {
     "tag":"000023722",
     "name":"野田　俊也",
-    "position":"講師",
+    "position":"准教授",
     "affiliation":"大学院経済学研究科",
     "url":"/focus/ja/people/k0001_04057.html"
   }
@@ -21195,7 +21187,7 @@
   {
     "tag":"000021115",
     "name":"山崎　清志",
-    "position":"特任講師",
+    "position":"特任准教授",
     "affiliation":"大学院農学生命科学研究科",
     "url":"/focus/ja/people/k0001_03161.html"
   }
@@ -21979,8 +21971,8 @@
   {
     "tag":"000019875",
     "name":"齋藤　瞳",
-    "position":"講師",
-    "affiliation":"医学部",
+    "position":"准教授",
+    "affiliation":"大学院医学系研究科",
     "url":"/focus/ja/people/k0001_02926.html"
   }
 ,
@@ -22779,7 +22771,7 @@
   {
     "tag":"000019440",
     "name":"草木迫　司",
-    "position":"助教",
+    "position":"准教授",
     "affiliation":"大学院理学系研究科",
     "url":"/focus/ja/people/k0001_02662.html"
   }
@@ -23716,7 +23708,7 @@
     "tag":"000019121",
     "name":"西川　昌輝",
     "position":"准教授",
-    "affiliation":"大学院工学系研究科",
+    "affiliation":"大学院医学系研究科",
     "url":"/focus/ja/people/k0001_02343.html"
   }
 ,
@@ -24787,7 +24779,7 @@
   {
     "tag":"000017699",
     "name":"松井　勇佑",
-    "position":"講師",
+    "position":"准教授",
     "affiliation":"大学院情報理工学系研究科",
     "url":"/focus/ja/people/k0001_02053.html"
   }
